@@ -1,0 +1,18 @@
+GOSYS
+=====
+
+My first TUI in go language
+
+Build and run :
+---------------
+                make run      # Build and run the TUI
+                make build    # Build the binary
+                make clean    # Clean binaries 
+
+Contributing
+------------
+Contributions are welcome! Feel free to submit pull requests or open issues.
+
+---
+
+Thank you for using GOSYS!
